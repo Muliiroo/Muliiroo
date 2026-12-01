@@ -51,17 +51,13 @@ Meu foco é resolver problemas reais com clareza operacional, diagnóstico ágil
 
 * **Tecnólogo em Análise e Desenvolvimento de Sistemas (ADS)** — FMU *(Conclusão prevista: Dezembro/2026)*
 * **Fundamentos de Qualidade de Software** — DIO *(Nov/2026 · Credencial `DH9OMVAM`)*
+* **Introdução ao Mercado de Qualidade de Software** — DIO *(Nov/2026 · Credencial `AOBPIOBF`)*
+* **Introdução à Qualidade de Software** — DIO *(Nov/2026 · Credencial `LIT9C5U5`)*
 * **Introdução a Testes de Software** — DIO *(Em andamento)*
 
 ---
 
-## 📊 Estatísticas no GitHub
+## 📫 Vamos conversar
 
-<div align="center">
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=Muliiroo&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true&hide_border=true"/>
-  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Muliiroo&layout=compact&langs_count=6&theme=github_dark&hide_border=true"/>
-</div>
-
----
-
-📫 **Conexões Profissionais:** [LinkedIn]([Cole aqui a URL do seu LinkedIn]) · ✉️ *[seu-email@dominio.com]*
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=fff)](https://www.linkedin.com/in/murilodsl/)
+[![Gmail](https://img.shields.io/badge/murilo.slourenco%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=fff)](mailto:murilo.slourenco@gmail.com)
