@@ -2,7 +2,7 @@
 
 ### Suporte Técnico & Sistemas | QA em formação | Desenvolvimento Web
 
-Graduando em **Análise e Desenvolvimento de Sistemas (ADS — FMU, conclusão dez/2026)**, unindo **4 anos e 8 meses de experiência na SPDM** (atendimento de alto volume ao público e registro, análise e tratamento de ocorrências no sistema da Secretaria de Saúde de São Paulo) ao desenvolvimento de **aplicações web práticas com JavaScript, APIs, WebSockets e automação**.
+Graduando em **Análise e Desenvolvimento de Sistemas (ADS — FMU, conclusão fev/2027)**, unindo **4 anos e 8 meses de experiência na SPDM** (atendimento de alto volume ao público e registro, análise e tratamento de ocorrências no sistema da Secretaria de Saúde de São Paulo) ao desenvolvimento de **aplicações web práticas com JavaScript, APIs, WebSockets e automação**.
 
 Meu foco é resolver problemas reais com clareza operacional, diagnóstico ágil e código limpo voltado para produtividade, suporte a sistemas e qualidade de software.
 
@@ -40,7 +40,7 @@ Meu foco é resolver problemas reais com clareza operacional, diagnóstico ágil
   Painel interativo em **HTML5, CSS3 e JavaScript** para gestão de candidaturas CLT (Suporte Técnico N1 / Sistemas) e projetos freelance. Integrado à **Gemini Interactions API v1** (`gemini-assistant.js`) para análise de aderência (0–100%) com saída estruturada em **JSON Schema**, leitura de links via `url_context`, refinamento multi-turno, timer de foco e exportação TSV para Google Sheets.
 
 * **[Meu Dia — Assistente Diário & Central de Produtividade](https://github.com/Muliiroo/assistente-diario)**
-  Central pessoal de tarefas, hábitos (com *streak*), metas, agenda, projetos, finanças e diário (com captura rápida `Ctrl+K`). Possui modo local sincronizado com `dados.json` via **PowerShell** e modo web com `localStorage`, importação/exportação JSON e configuração pronta para **Vercel** e **Firebase Hosting**.
+  Central pessoal de tarefas, hábitos (com *streak*), metas, agenda, projetos, finanças, diário (com captura rápida `Ctrl+K`) e **Radar de Vagas TI integrado com Assistente Gemini**. Possui modo local sincronizado com `dados.json` via **PowerShell** e modo web com `localStorage`, importação/exportação JSON e configuração pronta para **Vercel** e **Firebase Hosting**.
 
 * **[Calculadora Rankeada — Lógica de Programação (DIO)](https://github.com/Muliiroo/Calculadora-rankeada)**
   Projeto em **JavaScript** aplicando funções, estruturas condicionais e cálculo de saldo e classificação de nível a partir de entradas de desempenho.
@@ -49,7 +49,7 @@ Meu foco é resolver problemas reais com clareza operacional, diagnóstico ágil
 
 ## 🎓 Formação & Certificações
 
-* **Tecnólogo em Análise e Desenvolvimento de Sistemas (ADS)** — FMU *(Conclusão prevista: Dezembro/2026)*
+* **Tecnólogo em Análise e Desenvolvimento de Sistemas (ADS)** — FMU *(Previsão de conclusão: Fevereiro/2027)*
 * **Fundamentos de Qualidade de Software** — DIO *(Nov/2026 · Credencial `DH9OMVAM`)*
 * **Introdução ao Mercado de Qualidade de Software** — DIO *(Nov/2026 · Credencial `AOBPIOBF`)*
 * **Introdução à Qualidade de Software** — DIO *(Nov/2026 · Credencial `LIT9C5U5`)*
