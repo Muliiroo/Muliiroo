@@ -21,6 +21,7 @@ Meu foco é resolver problemas reais com clareza operacional, diagnóstico ágil
 ![Gemini API](https://img.shields.io/badge/Gemini_API-4285F4?style=flat-square&logo=googlegemini&logoColor=fff)
 ![JSON](https://img.shields.io/badge/JSON_Schema-000000?style=flat-square&logo=json&logoColor=fff)
 ![Planilhas](https://img.shields.io/badge/Excel_%2F_Google_Sheets-34A853?style=flat-square&logo=googlesheets&logoColor=fff)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=000)
 
 ### 🔧 Ferramentas, Qualidade & Deploy
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=fff)
@@ -53,6 +54,7 @@ Meu foco é resolver problemas reais com clareza operacional, diagnóstico ágil
 * **Fundamentos de Qualidade de Software** — DIO *(Nov/2026 · Credencial `DH9OMVAM`)*
 * **Introdução ao Mercado de Qualidade de Software** — DIO *(Nov/2026 · Credencial `AOBPIOBF`)*
 * **Introdução à Qualidade de Software** — DIO *(Nov/2026 · Credencial `LIT9C5U5`)*
+* **Power BI Completo - Do Básico ao Avançado** — Udemy *(Nov/2022 · 10h · [Credencial](https://ude.my/UC-afe973d5-1274-4beb-912a-a4347d15ab8e))*
 * **Introdução a Testes de Software** — DIO *(Em andamento)*
 
 ---
